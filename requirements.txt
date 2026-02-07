@@ -1,0 +1,4 @@
+django
+django-cors-headers
+google-generativeai
+python-dotenv

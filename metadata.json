@@ -1,0 +1,8 @@
+{
+  "name": "Ibom AI- Akwa Ibom AI Companion",
+  "description": "A robust indigenous AI companion for Akwa Ibomites, providing cultural insights, history, and assistance.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
